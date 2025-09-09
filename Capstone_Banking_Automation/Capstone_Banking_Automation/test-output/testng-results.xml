@@ -1,0 +1,427 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="11" passed="11" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-08T16:24:07 IST" name="Banking Automation Suite" finished-at="2025-09-08T16:26:03 IST" duration-ms="116065">
+    <groups>
+    </groups>
+    <test started-at="2025-09-08T16:24:07 IST" name="Transactions" finished-at="2025-09-08T16:24:56 IST" duration-ms="48496">
+      <class name="com.capstone.bank.tests.TransactionHistoryTests">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:com.capstone.bank.tests.TransactionHistoryTests@7b02881e]" started-at="2025-09-08T16:24:08 IST" name="setUp" finished-at="2025-09-08T16:24:30 IST" duration-ms="22018" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyTransactionHistoryVisible()[pri:0, instance:com.capstone.bank.tests.TransactionHistoryTests@7b02881e]" started-at="2025-09-08T16:24:30 IST" name="verifyTransactionHistoryVisible" finished-at="2025-09-08T16:24:52 IST" duration-ms="21743" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyTransactionHistoryVisible -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.capstone.bank.tests.TransactionHistoryTests@7b02881e]" started-at="2025-09-08T16:24:52 IST" name="tearDown" finished-at="2025-09-08T16:24:56 IST" duration-ms="4049" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.capstone.bank.tests.TransactionHistoryTests -->
+    </test> <!-- Transactions -->
+    <test started-at="2025-09-08T16:24:07 IST" name="Auth &amp; Transfer" finished-at="2025-09-08T16:25:56 IST" duration-ms="108460">
+      <class name="com.capstone.bank.tests.FundTransferTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.capstone.bank.tests.FundTransferTests@3a52dba3]" started-at="2025-09-08T16:25:20 IST" name="setUp" finished-at="2025-09-08T16:25:37 IST" duration-ms="17621" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:com.capstone.bank.tests.FundTransferTests@3a52dba3]" started-at="2025-09-08T16:25:37 IST" name="setUp" finished-at="2025-09-08T16:25:49 IST" duration-ms="12095" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="transferFundsBetweenAccounts()[pri:0, instance:com.capstone.bank.tests.FundTransferTests@3a52dba3]" started-at="2025-09-08T16:25:49 IST" name="transferFundsBetweenAccounts" finished-at="2025-09-08T16:25:51 IST" duration-ms="1942" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- transferFundsBetweenAccounts -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.capstone.bank.tests.FundTransferTests@3a52dba3]" started-at="2025-09-08T16:25:51 IST" name="tearDown" finished-at="2025-09-08T16:25:56 IST" duration-ms="4456" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.capstone.bank.tests.FundTransferTests -->
+      <class name="com.capstone.bank.tests.LoginTests">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:com.capstone.bank.tests.LoginTests@10683d9d]" started-at="2025-09-08T16:24:08 IST" name="setUp" finished-at="2025-09-08T16:24:32 IST" duration-ms="24071" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="loginWithInvalidCredentials()[pri:0, instance:com.capstone.bank.tests.LoginTests@10683d9d]" started-at="2025-09-08T16:24:32 IST" name="loginWithInvalidCredentials" finished-at="2025-09-08T16:24:40 IST" duration-ms="7923" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginWithInvalidCredentials -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.capstone.bank.tests.LoginTests@10683d9d]" started-at="2025-09-08T16:24:41 IST" name="tearDown" finished-at="2025-09-08T16:24:50 IST" duration-ms="9255" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:com.capstone.bank.tests.LoginTests@10683d9d]" started-at="2025-09-08T16:24:50 IST" name="setUp" finished-at="2025-09-08T16:25:06 IST" duration-ms="16358" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="loginWithValidCredentials()[pri:0, instance:com.capstone.bank.tests.LoginTests@10683d9d]" started-at="2025-09-08T16:25:06 IST" name="loginWithValidCredentials" finished-at="2025-09-08T16:25:16 IST" duration-ms="10169" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginWithValidCredentials -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.capstone.bank.tests.LoginTests@10683d9d]" started-at="2025-09-08T16:25:16 IST" name="tearDown" finished-at="2025-09-08T16:25:20 IST" duration-ms="3329" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.capstone.bank.tests.LoginTests -->
+    </test> <!-- Auth & Transfer -->
+    <test started-at="2025-09-08T16:24:07 IST" name="Loan &amp; EMI" finished-at="2025-09-08T16:26:03 IST" duration-ms="116065">
+      <class name="com.capstone.bank.tests.EMIValidationTests">
+        <test-method signature="validateEMICalculation(double,double,int,double)[pri:0, instance:com.capstone.bank.tests.EMIValidationTests@68e5eea7]" started-at="2025-09-08T16:26:03 IST" name="validateEMICalculation" data-provider="emiData" finished-at="2025-09-08T16:26:03 IST" duration-ms="54" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[100000.0]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[10.0]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[12]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[8791.59]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateEMICalculation -->
+        <test-method signature="validateEMICalculation(double,double,int,double)[pri:0, instance:com.capstone.bank.tests.EMIValidationTests@68e5eea7]" started-at="2025-09-08T16:26:03 IST" name="validateEMICalculation" data-provider="emiData" finished-at="2025-09-08T16:26:03 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[250000.0]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[12.0]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[24]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[11771.0]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateEMICalculation -->
+        <test-method signature="validateEMICalculation(double,double,int,double)[pri:0, instance:com.capstone.bank.tests.EMIValidationTests@68e5eea7]" started-at="2025-09-08T16:26:03 IST" name="validateEMICalculation" data-provider="emiData" finished-at="2025-09-08T16:26:03 IST" duration-ms="9" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[500000.0]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[9.5]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[60]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[10497.0]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateEMICalculation -->
+      </class> <!-- com.capstone.bank.tests.EMIValidationTests -->
+      <class name="com.capstone.bank.tests.LoanTests">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:com.capstone.bank.tests.LoanTests@63070bab]" started-at="2025-09-08T16:24:11 IST" name="setUp" finished-at="2025-09-08T16:24:30 IST" duration-ms="19488" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="applyForLoan(java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object)[pri:0, instance:com.capstone.bank.tests.LoanTests@63070bab]" started-at="2025-09-08T16:24:30 IST" name="applyForLoan" data-provider="loanData" finished-at="2025-09-08T16:24:48 IST" duration-ms="17747" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[john]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[demo]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[1000.0]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[100.0]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[1.0]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[approved]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- applyForLoan -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.capstone.bank.tests.LoanTests@63070bab]" started-at="2025-09-08T16:24:48 IST" name="tearDown" finished-at="2025-09-08T16:24:52 IST" duration-ms="3961" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:com.capstone.bank.tests.LoanTests@63070bab]" started-at="2025-09-08T16:24:52 IST" name="setUp" finished-at="2025-09-08T16:25:06 IST" duration-ms="13840" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="applyForLoan(java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object)[pri:0, instance:com.capstone.bank.tests.LoanTests@63070bab]" started-at="2025-09-08T16:25:06 IST" name="applyForLoan" data-provider="loanData" finished-at="2025-09-08T16:25:16 IST" duration-ms="10823" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[john]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[demo]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[1000000.0]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[0.0]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[1.0]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[denied]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- applyForLoan -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.capstone.bank.tests.LoanTests@63070bab]" started-at="2025-09-08T16:25:16 IST" name="tearDown" finished-at="2025-09-08T16:25:19 IST" duration-ms="2548" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:com.capstone.bank.tests.LoanTests@63070bab]" started-at="2025-09-08T16:25:19 IST" name="setUp" finished-at="2025-09-08T16:25:32 IST" duration-ms="12534" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="applyForLoan(java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object)[pri:0, instance:com.capstone.bank.tests.LoanTests@63070bab]" started-at="2025-09-08T16:25:32 IST" name="applyForLoan" data-provider="loanData" finished-at="2025-09-08T16:25:39 IST" duration-ms="7895" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[john]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[demo]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[1500.0]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[150.0]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[1.0]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[approved]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- applyForLoan -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.capstone.bank.tests.LoanTests@63070bab]" started-at="2025-09-08T16:25:39 IST" name="tearDown" finished-at="2025-09-08T16:25:41 IST" duration-ms="1830" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:com.capstone.bank.tests.LoanTests@63070bab]" started-at="2025-09-08T16:25:41 IST" name="setUp" finished-at="2025-09-08T16:25:55 IST" duration-ms="13249" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="applyForLoan(java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object)[pri:0, instance:com.capstone.bank.tests.LoanTests@63070bab]" started-at="2025-09-08T16:25:55 IST" name="applyForLoan" data-provider="loanData" finished-at="2025-09-08T16:26:01 IST" duration-ms="6516" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[john]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[demo]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[100.0]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[10.0]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[1.0]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[approved]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- applyForLoan -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.capstone.bank.tests.LoanTests@63070bab]" started-at="2025-09-08T16:26:01 IST" name="tearDown" finished-at="2025-09-08T16:26:03 IST" duration-ms="2281" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.capstone.bank.tests.LoanTests -->
+    </test> <!-- Loan & EMI -->
+  </suite> <!-- Banking Automation Suite -->
+</testng-results>
